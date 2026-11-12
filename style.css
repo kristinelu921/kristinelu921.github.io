@@ -16,6 +16,15 @@ p { margin: 0 0 24px; }
 .mantras { margin-top: 43px; }
 h2 { margin: 0 0 3px; font-size: 16px; line-height: 1.6; font-weight: 500; letter-spacing: -.25px; }
 .aside { color: #737373; font-size: 13px; margin-bottom: 20px; }
+.projects { margin-top: 43px; }
+.projects > h2 { margin-bottom: 20px; }
+.project { padding: 22px 0; border-top: 1px solid #e8e8e8; }
+.project h3 { margin: 0 0 7px; font-size: 17px; line-height: 1.6; font-weight: 600; letter-spacing: -.25px; }
+.project a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.project a:hover { color: #606060; }
+.project a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+.project p { margin-bottom: 0; }
+.project .project-meta { margin-bottom: 10px; color: #737373; font-size: 13px; }
 ul { list-style: none; padding: 0; margin: 0; }
 li { position: relative; padding-left: 24px; margin-bottom: 10px; }
 li::before { content: '—'; position: absolute; left: 0; color: #888; }
@@ -27,6 +36,8 @@ li::before { content: '—'; position: absolute; left: 0; color: #888; }
   h1 { font-size: 30px; margin-bottom: 25px; }
   p, li { font-size: 15px; line-height: 1.85; }
   .mantras { margin-top: 35px; }
+  .projects { margin-top: 35px; }
+  .project h3 { font-size: 16px; }
   .aside { font-size: 12px; }
   li { padding-left: 22px; }
 }

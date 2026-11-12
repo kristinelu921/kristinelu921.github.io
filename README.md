@@ -14,7 +14,8 @@ Then visit http://localhost:8000.
 
 ## Edit
 
-- `index.html`: name, biography, research interests, projects, and mantras
+- `index.html`: name, biography, research interests, and mantras
+- `projects.html`: research and project descriptions and links
 - `style.css`: layout, spacing, and typography
 - `fonts.css` and `fonts/`: locally hosted Manrope and its license
 

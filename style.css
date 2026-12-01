@@ -33,16 +33,9 @@ li::before { content: '—'; position: absolute; left: 0; color: #888; }
 :root { transition: background-color .6s ease, color .6s ease; }
 body::before {
   content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .8s ease;
-  background:
-    radial-gradient(circle 240px at calc(100% - 46px) calc(100% - 46px),
-      rgba(255, 255, 255, .95) 0, rgba(232, 237, 247, .55) 25%, rgba(205, 214, 232, .18) 60%, rgba(0, 0, 0, 0) 100%),
-    linear-gradient(to top right,
-      rgba(0, 0, 0, 0) 40%, rgba(222, 229, 242, .22) 50%, rgba(0, 0, 0, 0) 60%),
-    radial-gradient(ellipse 80vw 210px at 50% 0,
-      rgba(238, 241, 247, .97) 0, rgba(228, 233, 241, .9) 60%, rgba(150, 158, 175, .35) 85%, rgba(0, 0, 0, 0) 100%),
-    radial-gradient(ellipse min(640px, 64vw) 95vh at 50% 42%,
-      rgba(242, 245, 250, 1) 0, rgba(233, 237, 244, .97) 55%, rgba(200, 207, 220, .78) 75%, rgba(120, 128, 146, .3) 90%, rgba(0, 0, 0, 0) 100%),
-    #000;
+  /* Light falls off as 1 / (1 + (d / 0.4)^2) in linear light, sampled and converted to sRGB. */
+  background: radial-gradient(circle farthest-corner at calc(100% - 46px) calc(100% - 46px),
+    #eef2f8 0, #e7ebf1 10%, #d9dce2 20%, #babdc1 35%, #9da0a4 50%, #818386 70%, #6d6f72 85%, #626366 100%);
 }
 .moon-toggle {
   position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%;
@@ -55,8 +48,8 @@ body::before {
 .moon-toggle:focus-visible { outline: 2px solid #9aa3b2; outline-offset: 3px; }
 .night { background: #000; }
 .night body::before { opacity: 1; }
-.night .moon-toggle { filter: drop-shadow(0 0 8px #fff) drop-shadow(0 0 22px rgba(225, 232, 250, .9)) drop-shadow(0 0 48px rgba(200, 212, 240, .6)); }
-.night .site-header a, .night .aside, .night .project .project-meta { color: #555a63; }
+.night .moon-toggle { filter: drop-shadow(0 0 6px rgba(255, 255, 255, .9)) drop-shadow(0 0 16px rgba(230, 236, 250, .6)); }
+.night .site-header a, .night .aside, .night .project .project-meta { color: #3f434a; }
 .night .project { border-top-color: rgba(0, 0, 0, .14); }
 .night ::selection { background: #c9cfdb; }
 @media (max-width: 600px) {

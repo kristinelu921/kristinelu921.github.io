@@ -33,9 +33,9 @@ li::before { content: '—'; position: absolute; left: 0; color: #888; }
 :root { transition: background-color .6s ease, color .6s ease; }
 body::before {
   content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .8s ease;
-  /* Light falls off as 1 / (1 + (d / 0.4)^2) in linear light, sampled and converted to sRGB. */
+  /* Light falls off as 1 / (1 + (d / 0.75)^2) in linear light, sampled and converted to sRGB. */
   background: radial-gradient(circle farthest-corner at calc(100% - 46px) calc(100% - 46px),
-    #eef2f8 0, #e7ebf1 10%, #d9dce2 20%, #babdc1 35%, #9da0a4 50%, #818386 70%, #6d6f72 85%, #626366 100%);
+    #f8fafd 0, #f6f8fb 10%, #f1f3f5 20%, #e3e5e8 35%, #d3d5d7 50%, #bcbdc0 70%, #acadaf 85%, #9d9fa0 100%);
 }
 .moon-toggle {
   position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%;

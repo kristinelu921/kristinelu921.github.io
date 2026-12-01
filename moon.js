@@ -1,8 +1,5 @@
 (function () {
   var root = document.documentElement;
-  var stored = null;
-  try { stored = localStorage.getItem('theme'); } catch (e) {}
-  if (stored === 'night') root.classList.add('night');
 
   function setThemeColor() {
     var meta = document.querySelector('meta[name="theme-color"]');
@@ -34,7 +31,6 @@
       var night = root.classList.toggle('night');
       button.setAttribute('aria-pressed', String(night));
       setThemeColor();
-      try { localStorage.setItem('theme', night ? 'night' : 'day'); } catch (e) {}
     });
     document.body.appendChild(button);
     setThemeColor();

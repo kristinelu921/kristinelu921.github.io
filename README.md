@@ -23,6 +23,6 @@ Then visit http://localhost:8000.
 
 This repository and its GitHub Pages website are public.
 
-Website: https://kristinelu921.github.io/personal-website/
+Website: https://kristinelu921.github.io/landing/
 
 GitHub Pages serves the repository root on the `codex/add-research-projects` branch. Push updates to that branch to publish changes.

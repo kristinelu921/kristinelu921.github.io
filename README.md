@@ -25,4 +25,4 @@ This repository and its GitHub Pages website are public.
 
 Website: https://kristinelu921.github.io/landing/
 
-GitHub Pages serves the repository root on the `codex/add-research-projects` branch. Push updates to that branch to publish changes.
+GitHub Pages serves the repository root on the `main` branch. Push updates to `main` to publish changes.

@@ -23,6 +23,6 @@ Then visit http://localhost:8000.
 
 This repository and its GitHub Pages website are public.
 
-Website: https://kristinelu921.github.io/landing/
+Website: https://kristinelu921.github.io/
 
 GitHub Pages serves the repository root on the `main` branch. Push updates to `main` to publish changes.

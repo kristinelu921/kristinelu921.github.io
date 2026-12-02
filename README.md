@@ -15,13 +15,14 @@ Then visit http://localhost:8000.
 ## Edit
 
 - `index.html`: name, biography, research interests, and mantras
+- `projects.html`: research and project descriptions and links
 - `style.css`: layout, spacing, and typography
 - `fonts.css` and `fonts/`: locally hosted Manrope and its license
 
-## Privacy and hosting
+## Hosting
 
-This repository is private. GitHub Pages is intentionally not enabled.
+This repository and its GitHub Pages website are public.
 
-A private repository does not automatically make a GitHub Pages website private. Private GitHub Pages hosting requires an eligible GitHub Enterprise Cloud organization. Decide on website visibility before enabling publishing.
+Website: https://kristinelu921.github.io/landing/
 
-The HTML and assets are ready to serve as a static website when hosting is configured.
+GitHub Pages serves the repository root on the `codex/add-research-projects` branch. Push updates to that branch to publish changes.
